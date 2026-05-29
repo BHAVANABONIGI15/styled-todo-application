@@ -1,0 +1,17 @@
+{
+  "todos": [
+    {
+      "text": "anvika",
+      "completed": false,
+      "isActive": false,
+      "id": "zqIMeywJ5mE"
+    },
+    {
+      "text": "hj",
+      "completed": false,
+      "isActive": true,
+      "id": "ArXCioMve9Y"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
